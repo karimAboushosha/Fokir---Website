@@ -1,0 +1,618 @@
+body{
+    font-family: "Source Sans 3", sans-serif;
+}
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 75%;
+    margin: auto;
+}
+.clear-fix{
+    clear: both;
+}
+/*---------------------------NAVIGATION HEADERS SECTON----------------------------------- */
+.nav-logo a{
+    vertical-align: middle;
+    text-decoration: none;
+    color:#d92a4d;
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    top: 25px;
+}
+.nav-headers{
+    float: right;
+}
+.nav-headers li{
+    float: left;   
+     padding-left: 15px;
+    color: white;
+    font-size: 17px;
+    font-weight: 300;
+    list-style-type: none;
+}
+.nav-headers a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+.nav-headers a:hover{
+    color: #be1637;
+}
+/*---------------------------HERO SECTON----------------------------------- */
+.hero-section{
+    background-image: url(../Images/slider-02.jpg);  
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}  
+
+.background-color{
+    background-color: rgba(0, 0, 0, 0.788);
+    opacity:1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;   
+    bottom: 0; 
+}
+
+.hero-text{
+    text-align: center;
+    padding-top: 180px;
+}
+
+.hero-text  h1{
+    font-size: 70px;
+    color:#ff305b;
+    font-weight: 700;
+}
+.hero-text h3{
+    font-size: 24px;
+    color: white;
+    font-weight: 700;
+}
+.hero-text h2{
+    font-size: 26px;
+    color: white;
+    font-weight: 300;
+}
+
+
+
+/*---------------------------HELLO SECTON----------------------------------- */
+.hello{
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+}
+.hello-content {
+    overflow: hidden; 
+    width: 100%;
+}
+
+.helloimg{
+    float: left;
+    width: 35%; /* Adjust width for better alignment */
+    margin-right: 80px;
+    border: 8px solid rgb(78, 76, 76);
+    border-radius: 5px;
+}
+
+.image{
+    position: relative;
+    top:22px;
+    left:22px;
+    overflow: hidden;
+    
+}
+.image img{
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+}
+
+.imgicons{
+ 
+    position: absolute;
+    float:left;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-top:55%;
+    padding-left: 25%;
+    transition: 0.5s;
+    transform: translateY(100%);
+    overflow:hidden;
+
+}
+.imgicons img{
+    width: 40px;
+    float: left;
+
+}
+
+.helloimg:hover .imgicons{
+    background-color: rgba(0, 0, 0, 0.396);
+    transform: translateY(0);
+    border-radius: 5px;
+}
+
+
+/*-----------------------------------*/
+.hellosection {
+    width: 55%; 
+    float: left; 
+}
+.hellosection h2{
+    font-size: 33px;
+    font-weight: 600;
+    color: #333333;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 12px;
+    
+    
+}
+.hellosection h2::before{
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 45% ;
+    background-color: #ff305b;
+    left: -13px;
+    top: 25%; 
+}
+
+.hellosection p{
+    color: #555555;
+    border-bottom: 1px #333333 dotted;
+    padding-bottom: 20px;
+    width: 100%;
+    
+}
+
+.helloabpoints , .helloabpoints2 {
+    float: left;
+    padding-top: 20px;
+}
+.helloabpoints ul, .helloabpoints2 ul{
+    list-style-type: none;
+
+}
+
+.helloabpoints span, .helloabpoints2 span{
+    font-weight: 600;
+    color: #333333;
+    font: 14px;
+
+}
+.helloabpoints li, .helloabpoints2 li{
+    color: #555555;
+    padding-bottom: 15px;
+    font: 14px;
+}
+.helloabpoints ul {
+    padding-left: 0;
+
+}
+.helloabpoints2 ul{
+    padding-left: 80px;
+}
+
+.helloabbuttons{
+    /* text-align: center; */
+    float: left;
+    top: 20px;
+    
+}
+.helloabbuttons a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: solid 1px #ff305b;
+    color: white;
+    background-color: #ff305b;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+
+}
+/*---------------------Our Services------------------*/
+.our-services{
+    padding-top: 80px;
+    padding-bottom: 50px;
+    background-color: #F1F1F1;
+}
+.services{
+    width: 100%;
+    text-align: center ;
+
+}
+
+  .services h2, .portfolio h2, .cl-fed, .h2-blog, .contactheader{
+    font-size: 40px ;
+    color: #333333;
+    position: relative;
+    padding-bottom:20px ;
+
+}
+    .services h2::before, .portfolio h2::before, .cl-fed::before, .h2-blog::before, .contactheader::before{
+        content: "";
+        position: absolute;
+        border-width: 1px 0px;
+        width: 70px;
+        border-style: solid;
+        border-color: #ff305b;  
+        bottom: 0px;
+        margin: auto;
+        left: 0;
+        right: 0;
+        padding: 5px 0 2px;
+        
+    }
+
+.services h2::after, .portfolio h2::after, .cl-fed::after, .h2-blog::after, .contactheader::after{
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 1px;
+    background-color: #ff305b;
+    bottom:4px;
+    margin: auto;
+    left: 0;
+    right: 0;
+
+}
+
+.four-services h3{
+    font-size: 25px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.four-services p{
+    color: #555555;
+}
+.ux-design, .app-development, .product-design, .ux-design2{
+    margin-top: 40px;
+    float: left;
+    width: 25%;
+    text-align: center;
+    padding: 40px 15px;
+    transition: 0.5s;
+}
+
+.four-services img{
+    width: 50px;
+    transition: 0.5s;
+}
+
+.ux-design:hover, .app-development:hover, .product-design:hover, .ux-design2:hover{
+    background-color: white;
+    box-shadow: 2px 2px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.ux-design:hover img, .app-development:hover img, .product-design:hover img, .ux-design2:hover img{
+    transform: scale(1.15);
+}
+    
+/* ---------------OUR PORTFOLIO--------------------------*/ 
+.our-portfolio{
+    width: 100%;
+    padding-top:80px;
+    padding-bottom: 70px;
+}
+
+.portfolio{
+    text-align: center;
+    font-size: 25px;
+}
+
+.portfolio p{
+    font-size: 18px;
+    color: #333333;
+    display: inline;
+    margin: auto;
+    padding: 0px 10px 0 10px ;
+}
+
+.titles {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.first-group{
+    width: 100%;
+
+}
+.products{
+    float: left;
+    width: 33%;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.products img{
+    width: 100%;
+    padding: 10px ; 
+    }
+
+.products .overlay{
+    position: absolute;
+    top:10px;
+    left: 10px;
+    right: 10px;
+    bottom: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+
+}
+
+.products:hover .overlay {
+    opacity: 1;
+}
+
+/* ----------------------STATISTICS-----------------------------*/
+.our-statistics{
+    padding-top: 90px;
+    padding-bottom: 90px;
+    background-color: #F1F1F1;
+
+}
+.statistics{
+    width: 100%;
+    text-align: center;
+
+}
+.members, .projects, .files, .lines{
+    float: left;
+    width: 25%;
+    text-align: center;
+
+}
+.statistics h3{
+    font-size: 25px;
+    color: #33333;
+
+}
+.statistics p{
+    color: #555555;
+    font-weight: 600;
+}
+.statistics img{
+    width: 50px;
+}
+/*-------------------Client's Feedback----------------------------*/
+.client-feedback{
+padding-top: 80px;
+padding-bottom: 80px;
+}
+.feedback{
+    background-color: #F1F1F1;
+    width: 80%;
+    padding: 50px;
+    margin: auto;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.feedback::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0px;
+    height:0px;
+    /* border-top: 200px solid #ff305b; 
+    border-right: 200px solid blue; */
+    border-top: 100px solid #ff305b;
+    border-right: 100px solid transparent;
+    border-bottom: 100px solid transparent;
+    border-left: 100px solid #ff305b ;
+}
+
+.feedback-image{
+    float: left;
+    width: 20%;
+    position: relative;
+    z-index: 1;
+
+}
+.feedback-image img{
+border-radius: 50%;
+width: 120px;
+}
+.cl-fed{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.feedback-text h2{
+    color: #333333;
+    font-weight: 600;
+}
+.feedback-text h4{
+    color: grey;
+    font-weight: 500;
+    font: 12px;
+}
+.feedback-text p{
+    color: #555555;
+    font-style: italic;
+    font-weight: 500;
+}
+.feedback-text img{
+    width: 90px;
+    display: block;
+    
+}
+/*-----------------Our Blog------------------------*/  
+.our-blog{
+    padding-top:100px;
+    padding-bottom: 100px; 
+    background-color: #F1F1F1;
+}
+.h2-blog{
+    text-align: center;
+}
+.blog{
+    width: 100%;
+    padding-top: 30px;
+    text-align: center;
+
+}
+
+.textbox, .videobox{
+    width: 32%;
+    float: left; 
+    margin-left: 10px;
+    background-color: white;
+    overflow: hidden;
+}
+.content-image img{
+    width: 100%;
+
+}
+.content{
+    padding:15px ;
+
+}
+.content h3{
+color: #555555;
+font-weight: 400;
+font-size: 15   px;
+}
+.content a{
+color: #333333;
+font-size: 22px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.5s;
+    
+}
+.content a:hover{
+    color:#ff305b;
+}
+
+.content p{
+    color: #555555;
+    font-weight: 400;
+}
+.content .read-more{
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.content-iframe {
+    width: 100%;
+    position: relative;
+    padding-bottom: 56%;
+    height: 0;
+    overflow: hidden;
+}
+
+.content-iframe iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+/*-----------------Contact us------------------------*/  
+.contact-us{
+    padding-top: 80px;
+    padding-bottom: 50px; 
+}
+
+.contactheader{
+    text-align: center;
+}
+.contact{
+    padding-top: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.formdiv {
+    width: 100%;
+    max-width: 700px;
+    margin:  auto;
+}
+
+
+
+form input,
+form textarea {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#Name, #Email {
+    width: 49%;
+    float: left;
+}
+#Name{
+    margin-right: 10px;
+}
+
+form textarea{
+    height: 100px;
+    resize: none;
+}
+
+
+.send-message{
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: solid 1px #ff305b;
+    color: white;
+    background-color: #ff305b;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.send-message:hover{
+    background-color: #be1637;
+}
+
+/*-----------------Footer------------------------*/  
+.Footer{
+    padding-top: 50px;
+    padding-bottom: 50px;  
+    background-color: #333333;
+    text-align: center;
+
+}
+.foot-image{
+    width: 100%;
+    float: left;
+    
+}
+.foot-image img{
+    width: 40px;
+}
+.foot h3{
+    color: white;
+    font-weight: 500;
+    font-size: 17px;
+}
+.foot h3 span a{
+color: #d92a4d;
+text-decoration: none;
+}
